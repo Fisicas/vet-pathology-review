@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ed">
+  <title>References · Pathology Study Room</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="home.css">
+  <style>
+    .references { max-width: 900px; padding: clamp(26px, 5vw, 62px) 0 52px; line-height: 1.6; }
+    .references a { color: #244f45; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    .references a:hover { color: #913e31; }
+    .reference-intro { max-width: 68ch; color: #535950; }
+    .reference-jumps { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: 1.4rem 0 2rem; }
+    .reference-section { padding: 1.1rem 0 2rem; border-top: 1px solid #bfbeb0; }
+    .reference-section h2 { font-size: clamp(1.65rem, 4vw, 2.3rem); margin: .65rem 0 1.1rem; }
+    .reference-section h3 { margin-top: 1.7rem; }
+    .source-group h3 { padding-bottom: .5rem; border-bottom: 1px solid #bfbeb0; }
+    .source-group h3 span { display: block; font: 600 .73rem/1.5 Consolas,monospace; color: #984533; }
+    .book-chapters { display: grid; gap: .55rem; padding-left: 1.25rem; }
+    .book-chapters span { display: block; color: #535950; }
+    .source-list,.source-links { list-style: none; padding: 0; }
+    .source-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr)); gap: .85rem; }
+    .source-record { min-width: 0; padding: .95rem; border: 1px solid #d2cfc1; background: #fbf9f2; }
+    .source-record h4 { margin: 0 0 .55rem; font-size: 1rem; }
+    .source-record p { margin: .35rem 0; line-height: 1.45; }
+    .source-detail { color: #535950; font-size: .86rem; }
+    .source-links { display: grid; gap: .35rem; margin-top: .65rem; font-size: .88rem; line-height: 1.45; }
+    .reading-list { padding-left: 1.25rem; }
+    .reading-list li + li { margin-top: .5rem; }
+    .ris-chapters { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:.6rem; list-style:none; padding:0; margin:1rem 0; }
+    .ris-chapters a { display:flex; flex-direction:column; justify-content:center; gap:.1rem; min-height:100%; padding:.65rem .8rem; border:1px solid #d2cfc1; background:#fbf9f2; }
+    .ris-chapters span { font-size:.8rem; color:#535950; }
+    .references .ris-all { color:#fffdf4; text-decoration:none; margin-top:0; }
+    .references .ris-all:hover { color:#fffdf4; }
+  </style>
+</head>
+<body class="sr-home">
+  <div class="sr-wrap">
+    <header class="sr-bar">
+      <a class="sr-brand" href="index.html"><span class="sr-mark" aria-hidden="true"><i></i><i></i><i></i></span>Pathology Study Room</a>
+      <nav aria-label="Site"><a class="sr-navlink" href="about.html">About</a><a class="sr-navlink" href="references.html" aria-current="page">References</a></nav>
+    </header>
+    <main class="references" id="main">
+      <h1>References</h1>
+      <p class="reference-intro">The textbook provides the framework and page locators. The other readings support selected explanations, and each atlas entry links to its published specimen and reuse terms.</p>
+      <nav class="reference-jumps" aria-label="Reference sections">
+        <a href="#downloads">Download RIS files</a>
+        <a href="#textbook">Textbook and exam resources</a>
+        <a href="#reading">Scientific and diagnostic references</a>
+        <a href="#figures">Atlas figure credits</a>
+      </nav>
+
+      <section class="reference-section" id="downloads" aria-labelledby="ris-heading">
+        <h2 id="ris-heading">Download references</h2>
+        <p>Import the RIS files into EndNote, Zotero, or another reference manager. The combined file includes one record per source. Records include a verified DOI where available and a source link.</p>
+        <a class="sr-study-cta ris-all" href="ris/pathology-study-room-all.ris" download>All chapters · RIS</a>
+        <ul class="ris-chapters">
+          <li><a href="ris/pathology-study-room-chapter-01.ris" download>Chapter 1 · RIS <span>Cellular Injury, Adaptation, and Death</span></a></li>
+          <li><a href="ris/pathology-study-room-chapter-02.ris" download>Chapter 2 · RIS <span>Vascular Disorders and Thrombosis</span></a></li>
+          <li><a href="ris/pathology-study-room-chapter-03.ris" download>Chapter 3 · RIS <span>Inflammation and Healing</span></a></li>
+          <li><a href="ris/pathology-study-room-chapter-04.ris" download>Chapter 4 · RIS <span>Mechanisms of Microbial Infections</span></a></li>
+          <li><a href="ris/pathology-study-room-chapter-05.ris" download>Chapter 5 · RIS <span>Diseases of Immunity</span></a></li>
+          <li><a href="ris/pathology-study-room-chapter-06.ris" download>Chapter 6 · RIS <span>Neoplasia and Tumor Biology</span></a></li>
+        </ul>
+      </section>
+
+      <section class="reference-section" id="textbook">
+        <h2>Textbook and exam resources</h2>
+        <p>James F. Zachary, editor. <i>Pathologic Basis of Veterinary Disease</i>, seventh edition. Elsevier, © 2022. ISBN 978-0-323-71313-9. The Study Room uses chapters 1–6 and cites printed and electronic page locators as applicable. <a href="https://shop.elsevier.com/books/pathologic-basis-of-veterinary-disease/zachary/978-0-323-71313-9">Elsevier textbook and contents</a></p>
+        <ol class="book-chapters">
+          <li><strong>Mechanisms and Morphology of Cellular Injury, Adaptation, and Death</strong> <span>Miller, Lyle &amp; Zachary · pp. 16–73</span></li>
+          <li><strong>Vascular Disorders and Thrombosis</strong> <span>Mosier · pp. 74–103</span></li>
+          <li><strong>Inflammation and Healing</strong> <span>Ackermann · pp. 104–170</span></li>
+          <li><strong>Mechanisms of Microbial Infections</strong> <span>Stanton &amp; Zachary · pp. 171–294</span></li>
+          <li><strong>Diseases of Immunity</strong> <span>Snyder · pp. 295–340</span></li>
+          <li><strong>Neoplasia and Tumor Biology</strong> <span>Brannick, Newkirk &amp; Schaefer · pp. 341–394</span></li>
+        </ol>
+        <p>The American College of Veterinary Pathologists links to the official examination information and reading list. <a href="https://acvp.org/examination/phase-i-examination/">ACVP Phase I</a> · <a href="https://acvp.org/wp-content/uploads/ACVP_Phase_I_Examination_Blueprint.pdf">Exam blueprint</a> · <a href="https://acvp.org/wp-content/uploads/acvp_Phase_I_Example_Questions.pdf">Example questions</a></p>
+      </section>
+
+      <section class="reference-section" id="reading">
+        <h2>Scientific and diagnostic references</h2>
+        <section>
+          <h3>Chapter 2 · Vascular Disorders and Thrombosis</h3>
+          <ul class="reading-list">
+            <li><a href="https://doi.org/10.1093/cvr/cvq062">Levick JR and Michel CC (2010). Microvascular fluid exchange and the revised Starling principle.</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8193042/">Boysen SR and Gommeren K (2021). Assessment of Volume Status and Fluid Responsiveness in Small Animals.</a></li>
+            <li><a href="https://eclinpath.com/hemostasis/tests/">Cornell University eClinpath. Hemostasis tests.</a></li>
+            <li><a href="https://eclinpath.com/hemostasis/tests/inhibitors/antithrombin/">Cornell University eClinpath. Antithrombin.</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Chapter 3 · Inflammation and Healing</h3>
+          <ul class="reading-list">
+            <li><a href="https://doi.org/10.1038/nri2156">Ley K, Laudanna C, Cybulsky MI and Nourshargh S (2007). Getting to the site of inflammation: the leukocyte adhesion cascade updated.</a></li>
+            <li><a href="https://www.merckvetmanual.com/emergency-medicine-and-critical-care/wound-management-in-small-animals/general-principles-of-wound-healing-in-small-animals">Merck Veterinary Manual. General Principles of Wound Healing in Small Animals.</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Chapter 4 · Mechanisms of Microbial Infections</h3>
+          <ul class="reading-list">
+            <li><a href="https://doi.org/10.1177/0300985814564986">Clarke LL and Rissi DR (2015). Neuropathology of Natural Cytauxzoon felis Infection in Domestic Cats.</a></li>
+            <li><a href="https://www.merckvetmanual.com/reproductive-system/neosporosis-in-cattle/neosporosis-in-cattle">Merck Veterinary Manual. Neosporosis in Cattle.</a></li>
+            <li><a href="https://www.merckvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/diarrhea-in-neonatal-ruminants">Merck Veterinary Manual. Diarrhea in Neonatal Ruminants.</a></li>
+            <li><a href="https://www.merckvetmanual.com/digestive-system/infectious-diseases-of-the-gastrointestinal-tract-in-small-animals/canine-parvovirus-infection-parvoviral-enteritis-in-dogs">Merck Veterinary Manual. Canine Parvovirus Infection (Parvoviral Enteritis in Dogs).</a></li>
+            <li><a href="https://www.merckvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/paratuberculosis-in-ruminants">Merck Veterinary Manual. Paratuberculosis in Ruminants.</a></li>
+            <li><a href="https://www.aphis.usda.gov/nvap/reference-guide/control-eradication/bse">USDA APHIS National Veterinary Accreditation Program. Bovine Spongiform Encephalopathy.</a></li>
+            <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/immune-system/lymph-node/HyperplasiaLymphocyte">Hobbie K, Elmore SA and Kolenda-Roberts HM. Lymph Node—Hyperplasia, Lymphocyte. NTP Nonneoplastic Lesion Atlas.</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Chapter 5 · Diseases of Immunity</h3>
+          <ul class="reading-list">
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/2211293/">DiBartola SP, Tarr MJ, Webb DM and Giger U (1990). Familial renal amyloidosis in Chinese Shar Pei dogs.</a></li>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/6710810/">Boyce JT, DiBartola SP, Chew DJ and Gasper PW (1984). Familial renal amyloidosis in Abyssinian cats.</a></li>
+            <li><a href="https://www.ncbi.nlm.nih.gov/books/NBK27163/">Janeway CA Jr, Travers P, Walport M and Shlomchik MJ (2001). Responses to alloantigens and transplant rejection. Immunobiology, 5th ed.</a></li>
+            <li><a href="https://www.merckvetmanual.com/management-and-nutrition/management-of-the-neonate/failure-of-transfer-of-passive-immunity-in-large-animals">Merck Veterinary Manual. Failure of Transfer of Passive Immunity in Large Animals.</a></li>
+            <li><a href="https://www.merckvetmanual.com/urinary-system/noninfectious-diseases-of-the-urinary-system-in-small-animals/glomerular-disease-in-dogs-and-cats">Merck Veterinary Manual. Glomerular Disease in Dogs and Cats.</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Chapter 6 · Neoplasia and Tumor Biology</h3>
+          <ul class="reading-list">
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/14532326/">Lingaas F et al. (2003). A mutation in the canine BHD gene is associated with hereditary multifocal renal cystadenocarcinoma and nodular dermatofibrosis in the German Shepherd dog.</a></li>
+            <li><a href="https://doi.org/10.1177/0300985810389316">Kamstock DA et al. (2011). Recommended Guidelines for Submission, Trimming, Margin Evaluation, and Reporting of Tumor Biopsy Specimens in Veterinary Surgical Pathology.</a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3683899/">Jiricny J (2013). Postreplicative Mismatch Repair.</a></li>
+            <li><a href="https://doi.org/10.1177/0300985821999831">Avallone G et al. (2021). Review of Histological Grading Systems in Veterinary Medicine.</a></li>
+            <li><a href="https://www.vet.cornell.edu/departments-centers-and-institutes/sprecher-institute-comparative-cancer-research/treatment-strategies/diagnosis-and-staging">Cornell University College of Veterinary Medicine. Diagnosis and Staging.</a></li>
+            <li><a href="https://www.msdvetmanual.com/generalized-conditions/paraneoplastic-disorders-in-small-animals/endocrinological-paraneoplastic-syndromes-in-small-animals">MSD Veterinary Manual. Endocrinological Paraneoplastic Syndromes in Small Animals.</a></li>
+          </ul>
+        </section>
+      </section>
+
+      <section class="reference-section" id="figures">
+        <h2>Atlas figure credits</h2>
+        <p>Each of the 47 atlas plates shows a published specimen. The credits identify the original figure and any crop, resize or format change. Study labels are rendered as a separate layer.</p>
+        <p>The <i>National Toxicology Program Nonneoplastic Lesion Atlas</i> is edited by Cesta MF, Herbert RA, Brix A, Malarkey DE and Sills RC. Individual entry authors appear with each plate. <a href="https://doi.org/10.22427/NTP-OTHER-1007">Atlas DOI</a> · <a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP citation and reuse guide</a></p>
+        <p>Images credited to the CDC Public Health Image Library are freely available on the CDC website. CDC links open in a new tab. <a href="https://wwwn.cdc.gov/phil/FAQ.aspx" target="_blank" rel="noopener noreferrer">PHIL reuse FAQ</a> · <a href="https://www.cdc.gov/other/agencymaterials.html" target="_blank" rel="noopener noreferrer">CDC reuse policy</a></p>
+        <nav class="reference-jumps" aria-label="Atlas credits by chapter">
+          <a href="#plates-chapter-1">Chapter 1</a>
+          <a href="#plates-chapter-2">Chapter 2</a>
+          <a href="#plates-chapter-3">Chapter 3</a>
+          <a href="#plates-chapter-4">Chapter 4</a>
+          <a href="#plates-chapter-5">Chapter 5</a>
+          <a href="#plates-chapter-6">Chapter 6</a>
+        </nav>
+
+        <section aria-labelledby="plates-chapter-1" class="source-group">
+          <h3 id="plates-chapter-1"><span>Chapter 1</span> Mechanisms and Morphology of Cellular Injury, Adaptation, and Death</h3>
+          <ul class="source-list">
+          <li class="source-record">
+            <h4><a href="ch1/index.html#atlas/hepatic-necrosis">A sharply demarcated area in liver</a></h4>
+            <p>Robert R. Maronpot · NTP Nonneoplastic Lesion Atlas, Liver—Necrosis, fig. 4.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 937 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/hepatobiliary-system/liver/Necrosis">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch1/index.html#atlas/renal-tubule-degeneration">Vacuoles in renal tubular epithelium</a></h4>
+            <p>John Curtis Seely and Amy Brix · NTP Nonneoplastic Lesion Atlas, Kidney, Renal Tubule—Degeneration, fig. 2.</p>
+            <p class="source-detail">Full NTP field at original dimensions. 1,800 × 1,165 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/urinary-system/kidney/RenalTubule-Degeneration?page=1">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch1/index.html#atlas/airway-squamous-metaplasia">Squamous lining of a nasal septum</a></h4>
+            <p>Rodney A. Miller and Mark F. Cesta · NTP Nonneoplastic Lesion Atlas, Nose, Epithelium—Metaplasia, Squamous, fig. 3.</p>
+            <p class="source-detail">Full NTP field at original dimensions. 1,800 × 1,167 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/respiratory-system/nose/Epithelium-MetaplasiaSquamous?page=2">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch1/index.html#atlas/lymphoid-apoptosis">Small dark bodies in a lymph node</a></h4>
+            <p>Kristen Hobbie, Susan A. Elmore and Holly M. Kolenda-Roberts · NTP Nonneoplastic Lesion Atlas, Lymph Node—Apoptosis, Lymphocyte, fig. 2 · original arrow retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 924 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/immune-system/lymph-node/ApoptosisLymphocyte?page=1">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch1/index.html#atlas/hepatic-lipidosis">Clear vacuoles in hepatocytes</a></h4>
+            <p>Robert R. Maronpot · NTP Nonneoplastic Lesion Atlas, Liver—Fatty Change, fig. 4.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 1,084 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/hepatobiliary-system/liver/FattyChange">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch1/index.html#atlas/renal-mineralization">Basophilic deposits in the renal cortex</a></h4>
+            <p>John Curtis Seely and Amy Brix · NTP Nonneoplastic Lesion Atlas, Kidney—Mineralization, fig. 1.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 1,084 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/urinary-system/kidney/Mineralization?page=1">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch1/index.html#atlas/lymphoid-pigment">Golden-brown granules in a lymph node</a></h4>
+            <p>Kristen Hobbie, Susan A. Elmore and Holly M. Kolenda-Roberts · NTP Nonneoplastic Lesion Atlas, Lymph Node—Pigment, fig. 1 · original arrows retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 1,084 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/immune-system/lymph-node/Pigment">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="plates-chapter-2" class="source-group">
+          <h3 id="plates-chapter-2"><span>Chapter 2</span> Vascular Disorders and Thrombosis</h3>
+          <ul class="source-list">
+          <li class="source-record">
+            <h4><a href="ch2/index.html#atlas/aortic-valve-thrombus">A mass attached to an aortic valve</a></h4>
+            <p>Crystal L. Johnson and Abraham Nyska · NTP Nonneoplastic Lesion Atlas, Blood Vessel—Thrombus, fig. 3 · original arrow retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 790 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/cardiovascular-system/blood-vessel/Thrombus">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch2/index.html#atlas/muscle-edema">Pale spaces between muscle fibers</a></h4>
+            <p>Torrie A. Crabbs · NTP Nonneoplastic Lesion Atlas, Skeletal Muscle—Edema, fig. 1.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 1,084 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/musculoskeletal-system/skeletal-muscle/Edema">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch2/index.html#atlas/bladder-edema">Fluid expansion beneath bladder mucosa</a></h4>
+            <p>John Curtis Seely and Abraham Nyska · NTP Nonneoplastic Lesion Atlas, Urinary Bladder—Edema, fig. 1.</p>
+            <p class="source-detail">Full NTP field at original dimensions. 1,800 × 1,100 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/urinary-system/urinary-bladder/Edema">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch2/index.html#atlas/pulmonary-hemorrhage">Erythrocytes around a pulmonary vein</a></h4>
+            <p>Mark F. Cesta, Darlene Dixon, Ronald A. Herbert and Lauren M. Staska · NTP Nonneoplastic Lesion Atlas, Lung—Hemorrhage, fig. 1 · original arrows retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 938 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/respiratory-system/lung/Hemorrhage">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch2/index.html#atlas/node-congestion">Blood-filled vessels in a lymph node</a></h4>
+            <p>Kristen Hobbie, Susan A. Elmore and Holly M. Kolenda-Roberts · NTP Nonneoplastic Lesion Atlas, Lymph Node—Congestion, fig. 1 · original arrows retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 1,084 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/immune-system/lymph-node/Congestion">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch2/index.html#atlas/pulmonary-arterial-thrombus">Fibrillary material in a pulmonary artery</a></h4>
+            <p>Crystal L. Johnson and Abraham Nyska · NTP Nonneoplastic Lesion Atlas, Blood Vessel—Thrombus, fig. 1 · original arrow retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 790 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/cardiovascular-system/blood-vessel/Thrombus">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch2/index.html#atlas/renal-infarct">A pale wedge in the renal cortex</a></h4>
+            <p>John Curtis Seely and Amy Brix · NTP Nonneoplastic Lesion Atlas, Kidney—Infarct, fig. 1.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 943 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/urinary-system/kidney/Infarct">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="plates-chapter-3" class="source-group">
+          <h3 id="plates-chapter-3"><span>Chapter 3</span> Inflammation and Healing</h3>
+          <ul class="source-list">
+          <li class="source-record">
+            <h4><a href="ch3/index.html#atlas/wound-granulation">Architecture of a healing wound</a></h4>
+            <p>© 2017 Ciarlillo, Celeste, Carmeliet, Boerboom &amp; Theoret · PLOS ONE · Fig. 1B panel crop, original outline and scale retained.</p>
+            <p class="source-detail">Single panel cropped from the publisher figure and saved as JPEG. 1,135 × 842 px.</p>
+            <ul class="source-links">
+              <li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0180586#pone.0180586.g001">A hypoxia response element in the Vegfa promoter is required for basal Vegfa expression in skin and for optimal granulation tissue formation during wound healing in mice</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch3/index.html#atlas/skin-acute">Segmented nuclei among dermal fibers</a></h4>
+            <p>Molly H. Boyle and Georgette D. Hill · NTP Nonneoplastic Lesion Atlas, Skin—Inflammation · Fig. 3.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 932 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/integumentary-system/skin/Inflammation">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch3/index.html#atlas/skin-suppurative">A dense cellular exudate in skin</a></h4>
+            <p>Molly H. Boyle and Georgette D. Hill · NTP Nonneoplastic Lesion Atlas, Skin—Inflammation · Fig. 5.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 932 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/integumentary-system/skin/Inflammation">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch3/index.html#atlas/skin-granuloma">A circumscribed lesion with a pink center</a></h4>
+            <p>Molly H. Boyle and Georgette D. Hill · NTP Nonneoplastic Lesion Atlas, Skin—Inflammation · Fig. 10, original asterisk retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 932 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/integumentary-system/skin/Inflammation">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch3/index.html#atlas/skin-chronic-active">Inflammatory aggregates in remodeled dermis</a></h4>
+            <p>Molly H. Boyle and Georgette D. Hill · NTP Nonneoplastic Lesion Atlas, Skin—Inflammation · Fig. 9.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 932 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/integumentary-system/skin/Inflammation">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch3/index.html#atlas/wound-epithelial-tongues">Two epithelial edges advancing across a defect</a></h4>
+            <p>© 2017 Ciarlillo, Celeste, Carmeliet, Boerboom &amp; Theoret · PLOS ONE · Fig. 1A panel crop, original markings and scale retained.</p>
+            <p class="source-detail">Single panel cropped from the publisher figure and saved as JPEG. 1,135 × 842 px.</p>
+            <ul class="source-links">
+              <li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0180586#pone.0180586.g001">A hypoxia response element in the Vegfa promoter is required for basal Vegfa expression in skin and for optimal granulation tissue formation during wound healing in mice</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch3/index.html#atlas/wound-capillaries">Capillary profiles in a healing wound</a></h4>
+            <p>© 2017 Ciarlillo, Celeste, Carmeliet, Boerboom &amp; Theoret · PLOS ONE · Fig. 1C panel crop, original arrows and scale retained.</p>
+            <p class="source-detail">Single panel cropped from the publisher figure and saved as JPEG. 1,135 × 851 px.</p>
+            <ul class="source-links">
+              <li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0180586#pone.0180586.g001">A hypoxia response element in the Vegfa promoter is required for basal Vegfa expression in skin and for optimal granulation tissue formation during wound healing in mice</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch3/index.html#atlas/skin-fibrosis">Expanded collagenous tissue beneath epidermis</a></h4>
+            <p>Molly H. Boyle and Georgette D. Hill · NTP Nonneoplastic Lesion Atlas, Skin—Fibrosis · Fig. 1, original arrow retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally from 1,800 px wide with Lanczos and saved as JPEG. 1,440 × 1,084 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/integumentary-system/skin/Fibrosis">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/guide">NTP reuse with attribution</a></li>
+            </ul>
+          </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="plates-chapter-4" class="source-group">
+          <h3 id="plates-chapter-4"><span>Chapter 4</span> Mechanisms of Microbial Infections</h3>
+          <ul class="source-list">
+          <li class="source-record">
+            <h4><a href="index.html#atlas/intestinal-injury">Crypt collapse in canine parvoviral enteritis</a></h4>
+            <p>Ana Paula Gnocato Mortari et al. · Ciência Rural (2024), fig. 1A · panel crop. The scale bar and caption differ in the publication.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 468 × 349 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.1590/0103-8478cr20220472">Severe enteritis in dogs associated with single and mixed infections</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="index.html#atlas/mucosa">Granulomatous ileitis in bovine paratuberculosis</a></h4>
+            <p>David Zapico et al. · Frontiers in Veterinary Science (2025), supp. fig. S1d · panel cropped. source inset and asterisk retained.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 1,051 × 771 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.3389/fvets.2025.1549056">A nod to paratuberculosis: NOD1 and NOD2 expression in the pathological spectrum of Mycobacterium avium subsp. paratuberculosis infection in cattle</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="index.html#atlas/clostridial-villus">Bacilli along a necrotic canine villus</a></h4>
+            <p>Ana Paula Gnocato Mortari et al. · Ciência Rural (2024), fig. 1D · single panel cropped from the published figure.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 468 × 345 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.1590/0103-8478cr20220472">Severe enteritis in dogs associated with single and mixed infections</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="index.html#atlas/airway">Viral antigen in injured bronchiolar epithelium</a></h4>
+            <p>Selwyn A. Headley et al. · Scientific Reports (2018), fig. 5F · cropped from the PMC figure.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 328 × 217 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.1038/s41598-018-31540-0">Canine morbillivirus (canine distemper virus) with concomitant canine adenovirus, canine parvovirus-2, and Neospora caninum in puppies: a retrospective immunohistochemical study</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="index.html#atlas/intestinal-surface">Cryptosporidia at the luminal border</a></h4>
+            <p>CDC / Dr. Edwin P. Ewing, Jr. (1982) · PHIL 550 · freely available on the CDC website.</p>
+            <p class="source-detail">Full CDC PHIL image field. 700 × 479 px.</p>
+            <ul class="source-links">
+              <li><a href="https://wwwn.cdc.gov/phil/Details.aspx?pid=550" target="_blank" rel="noopener noreferrer">CDC PHIL record 550</a></li>
+              <li><a href="https://www.cdc.gov/other/agencymaterials.html" target="_blank" rel="noopener noreferrer">Public domain — CDC PHIL</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="index.html#atlas/tissue-pas">Endospores in a PAS-stained spherule</a></h4>
+            <p>CDC / Dr. Lucille K. Georg (1972) · PHIL 487 · freely available on the CDC website.</p>
+            <p class="source-detail">Full CDC PHIL image field. 700 × 460 px.</p>
+            <ul class="source-links">
+              <li><a href="https://wwwn.cdc.gov/phil/Details.aspx?pid=487" target="_blank" rel="noopener noreferrer">CDC PHIL record 487</a></li>
+              <li><a href="https://www.cdc.gov/other/agencymaterials.html" target="_blank" rel="noopener noreferrer">Public domain — CDC PHIL</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="index.html#atlas/brain-gray">Spongiform vacuoles in bovine gray matter</a></h4>
+            <p>USDA APHIS / Dr. Al Jenny (2003) · PHIL 5435 · freely available on the CDC website.</p>
+            <p class="source-detail">Full CDC PHIL image field. 700 × 558 px.</p>
+            <ul class="source-links">
+              <li><a href="https://wwwn.cdc.gov/phil/Details.aspx?pid=5435" target="_blank" rel="noopener noreferrer">CDC PHIL record 5435</a></li>
+              <li><a href="https://www.cdc.gov/other/agencymaterials.html" target="_blank" rel="noopener noreferrer">Public domain — USDA APHIS via CDC PHIL</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="index.html#atlas/brain-impression">An inclusion in a canine brain impression</a></h4>
+            <p>CDC / Graham Heid (1961) · PHIL 25723 · freely available on the CDC website.</p>
+            <p class="source-detail">Full CDC PHIL image field. 700 × 476 px.</p>
+            <ul class="source-links">
+              <li><a href="https://wwwn.cdc.gov/phil/Details.aspx?pid=25723" target="_blank" rel="noopener noreferrer">CDC PHIL record 25723</a></li>
+              <li><a href="https://www.cdc.gov/other/agencymaterials.html" target="_blank" rel="noopener noreferrer">Public domain — CDC PHIL</a></li>
+            </ul>
+          </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="plates-chapter-5" class="source-group">
+          <h3 id="plates-chapter-5"><span>Chapter 5</span> Diseases of Immunity</h3>
+          <ul class="source-list">
+          <li class="source-record">
+            <h4><a href="ch5/index.html#atlas/lupus-nephritis">A hypercellular glomerulus in lupus nephritis</a></h4>
+            <p>Kjersti Daae Horvei et al. · PLOS ONE (2017), fig. 1, moderate nephritis row, left panel · cropped from the published figure.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 586 × 585 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.1371/journal.pone.0188863.g001">Lupus nephritis progression in FcγRIIB-/-yaa mice is associated with early development of glomerular electron dense deposits and loss of renal DNase I in severe disease</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch5/index.html#atlas/lupus-deposits">Granular glomerular IgG in lupus nephritis</a></h4>
+            <p>Kjersti Daae Horvei et al. · PLOS ONE (2017), fig. 1, moderate nephritis row, right panel · cropped from the published figure.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 586 × 585 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.1371/journal.pone.0188863.g001">Lupus nephritis progression in FcγRIIB-/-yaa mice is associated with early development of glomerular electron dense deposits and loss of renal DNase I in severe disease</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch5/index.html#atlas/feline-pemphigus">Acantholytic keratinocytes in feline pemphigus</a></h4>
+            <p>Stefan Hobi, Julia A. Beatty, Jeanine R. Sandy and Vanessa R. Barrs · Veterinary Medicine and Science (2022), fig. 2b · panel cropped and source markings retained.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 817 × 532 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.1002/vms3.768">Successful management of feline pemphigus foliaceus with pentoxifylline and topical hydrocortisone aceponate</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch5/index.html#atlas/feline-eosinophilic-granuloma">A flame figure in feline oral mucosa</a></h4>
+            <p>Luiza Presser Ehlers et al. · Acta Scientiae Veterinariae (2019), fig. 1D · panel crop. The scale bar and caption differ in the publication.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 942 × 709 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.22456/1679-9216.98316">Epidemiologic and Pathologic Aspects of Feline Eosinophilic Granuloma Complex</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch5/index.html#atlas/node-paracortical-hyperplasia">Expansion of the lymph-node paracortex</a></h4>
+            <p>Kristen Hobbie, Susan A. Elmore and Holly M. Kolenda-Roberts · NTP Nonneoplastic Lesion Atlas, Lymph Node—Hyperplasia, Lymphocyte, fig. 1 · resized. source arrow retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally to 1,600 px wide and encoded in lossless WebP. 1,600 × 1,200 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/immune-system/lymph-node/HyperplasiaLymphocyte">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/support/policies">Public domain under NTP web policy</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch5/index.html#atlas/node-lymphoid-depletion">Lymphoid depletion in an atrophic node</a></h4>
+            <p>Kristen Hobbie, Susan A. Elmore and Holly M. Kolenda-Roberts · NTP Nonneoplastic Lesion Atlas, Lymph Node—Atrophy, fig. 1 · resized. source arrow and arrowhead retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally to 1,600 px wide and encoded in lossless WebP. 1,600 × 1,204 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/immune-system/lymph-node/Atrophy">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/support/policies">Public domain under NTP web policy</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch5/index.html#atlas/renal-amyloid">Amorphous material expands glomeruli</a></h4>
+            <p>John Curtis Seely and Amy Brix · NTP Nonneoplastic Lesion Atlas, Kidney—Amyloid, fig. 1 · resized. figure number retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally to 1,600 px wide and encoded in lossless WebP. 1,600 × 1,204 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/urinary-system/kidney/Amyloid">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/support/policies">Public domain under NTP web policy</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch5/index.html#atlas/congo-red-birefringence">Congo red under polarized light</a></h4>
+            <p>John Curtis Seely and Amy Brix · NTP Nonneoplastic Lesion Atlas, Kidney—Amyloid, fig. 5 · resized at published brightness and color.</p>
+            <p class="source-detail">Full NTP field resized proportionally to 1,600 px wide and encoded in lossless WebP. 1,600 × 1,204 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/urinary-system/kidney/Amyloid">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/support/policies">Public domain under NTP web policy</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch5/index.html#atlas/splenic-amyloid">Amyloid surrounds atrophic splenic white pulp</a></h4>
+            <p>Kristen Hobbie, Susan A. Elmore and Holly M. Kolenda-Roberts · NTP Nonneoplastic Lesion Atlas, Spleen—Amyloid, fig. 1 · resized. source arrow and arrowhead retained.</p>
+            <p class="source-detail">Full NTP field resized proportionally to 1,600 px wide and encoded in lossless WebP. 1,600 × 1,204 px.</p>
+            <ul class="source-links">
+              <li><a href="https://ntp.niehs.nih.gov/atlas/nnl/immune-system/spleen/Amyloid">NTP lesion entry</a></li>
+              <li><a href="https://ntp.niehs.nih.gov/support/policies">Public domain under NTP web policy</a></li>
+            </ul>
+          </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="plates-chapter-6" class="source-group">
+          <h3 id="plates-chapter-6"><span>Chapter 6</span> Neoplasia and Tumor Biology</h3>
+          <ul class="source-list">
+          <li class="source-record">
+            <h4><a href="ch6/index.html#atlas/squamous-invasion">Invasive feline squamous cell carcinoma</a></h4>
+            <p>Nomeda Juodžiukynienė, Kristina Lasienė, Nijolė Savickienė and Albina Aniulienė · Animals (2025), fig. 3 · full field proportionally resized.</p>
+            <p class="source-detail">Full field resized proportionally from 1,946 × 1,469 px with Lanczos and encoded in lossless WebP. 1,600 × 1,208 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.3390/ani15030316">Mast Cell Density in Squamous Cell Carcinoma of Skin in Dogs and Cats</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch6/index.html#atlas/mammary-p63">In situ and invasive mammary carcinoma</a></h4>
+            <p>Florian Chocteau, Jérôme Abadie, Delphine Loussouarn and Frédérique Nguyen · Frontiers in Veterinary Science (2019), fig. 1A–D · full publisher figure field.</p>
+            <p class="source-detail">Full published figure field. 1,417 × 1,065 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.3389/fvets.2019.00388">Proposal for a Histological Staging System of Mammary Carcinomas in Dogs and Cats. Part 1: Canine Mammary Carcinomas</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch6/index.html#atlas/nodal-metastasis">Squamous carcinoma within a draining lymph node</a></h4>
+            <p>Jin Seok and Sungin Lee · Frontiers in Veterinary Science (2024), fig. 4C · single source panel cropped.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 559 × 303 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.3389/fvets.2024.1429094">Case report: Evaluation of cutaneous squamous cell carcinoma metastasized to lymph nodes using 18F-fluoro-2-deoxy-D-glucose positron emission tomography/computed tomography in a dog</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch6/index.html#atlas/tumor-osteoid">Neoplastic osteoid in an extraskeletal osteosarcoma</a></h4>
+            <p>Giovanni Tremolada et al. · Frontiers in Veterinary Science (2023), fig. 3C · single source panel cropped.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 565 × 614 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.3389/fvets.2023.1197236">Primary extraskeletal osteosarcoma of the post-hepatic caudal vena cava in a dog—Case report</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch6/index.html#atlas/mitotic-atypia">Tripolar mitosis in a cutaneous mast cell tumor</a></h4>
+            <p>Christof A. Bertram et al. · Veterinary Sciences (2024 issue), fig. 2a · single source panel cropped.</p>
+            <p class="source-detail">Single panel cropped from the published figure and encoded in lossless WebP. 488 × 410 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.3390/vetsci11010005">Atypical Mitotic Figures Are Prognostically Meaningful for Canine Cutaneous Mast Cell Tumors</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch6/index.html#atlas/lymphoma-phenotype">Diffuse lymphoma with overlapping immunomarkers</a></h4>
+            <p>Giorgia Mezzalira et al. · Frontiers in Veterinary Science (2025), fig. 1A–D · full publisher figure field.</p>
+            <p class="source-detail">Full published figure field. 1,429 × 1,141 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.3389/fvets.2025.1578425">Morphological, phenotypical and molecular characterization of canine lymphomas with dual T- and B-cell markers expression</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch6/index.html#atlas/spindle-cell-lipoma">Mature fat and spindle cells in a benign lipoma variant</a></h4>
+            <p>Marta Santos, Ricardo Marcos, João Oliveira and Giancarlo Avallone · Veterinary Medicine and Science (2025), fig. 2A–D · full figure re-encoded losslessly.</p>
+            <p class="source-detail">Full figure encoded in lossless WebP at published dimensions. 753 × 566 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.1002/vms3.70587">Cytology and Differential Diagnosis of Canine Spindle Cell Lipoma</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          <li class="source-record">
+            <h4><a href="ch6/index.html#atlas/caval-tumor-ct">An intravascular tumor obstructing the caudal vena cava</a></h4>
+            <p>Giovanni Tremolada et al. · Frontiers in Veterinary Science (2023), fig. 2C–D · adjoining source panels cropped.</p>
+            <p class="source-detail">Adjacent source panels cropped and encoded in lossless WebP. 961 × 518 px.</p>
+            <ul class="source-links">
+              <li><a href="https://doi.org/10.3389/fvets.2023.1197236">Primary extraskeletal osteosarcoma of the post-hepatic caudal vena cava in a dog—Case report</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+            </ul>
+          </li>
+          </ul>
+        </section>
+      </section>
+    </main>
+    <footer class="sr-foot"><a href="index.html">Return to the Study Room</a><a href="about.html">About this project</a></footer>
+  </div>
+</body>
+</html>
